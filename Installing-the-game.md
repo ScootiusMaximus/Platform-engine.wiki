@@ -20,6 +20,10 @@ Installing python (windows devices):
 
 **Installing the game:**
 
+![image](https://github.com/user-attachments/assets/4f4c3d73-6aa0-46e9-9a09-d9ca6c6c1c98)
+
+![image](https://github.com/user-attachments/assets/496ec3a9-968e-4f8e-b346-5889d33d6f1c)
+
 ![image](https://github.com/user-attachments/assets/280ead6f-20f5-4c95-9c9d-92c1e23f3d1b)
 
 ![IMG_20241217_190311555_HDR](https://github.com/user-attachments/assets/5cfa2ab0-34c7-4e18-b087-509900c8d124)
